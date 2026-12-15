@@ -1,0 +1,4 @@
+.vscode/
+# Code.gs is safe to track (the secret lives in Script Properties, never in code);
+# only the local clasp config stays out of version control.
+apps-script/.clasp.json
